@@ -3,6 +3,7 @@ Welcome to the Marlin_ABL wiki!
 # Choses à vérifier avant utilisation : 
  
  * le ventilateur tourne
+ * vérifier la position des endstops pour voir si le "homing" peut se faire correctement
  * on ne fait pas de "homing" avec quelque chose sur le plateau
  * quand l'imprimante est placée face à vous (ventilateur et extrudeur devant vous), on met les pinces sur l'avant et l'arrière du plateau et pas sur les côtés
 
